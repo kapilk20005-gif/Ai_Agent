@@ -1,0 +1,6 @@
+{
+  "name": "Adani FinSentry AI",
+  "description": "An autonomous finance compliance and anomaly detection agent that processes spend invoices, extracts structured fields, and performs real-time GST validation, regulatory rate checks, arithmetic audits, and web-grounded price benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
